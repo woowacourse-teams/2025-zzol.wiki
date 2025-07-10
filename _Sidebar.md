@@ -3,7 +3,6 @@
 ## 📌 프로젝트 개요
 - [프로젝트 주제 및 기획 배경](https://github.com/woowacourse-teams/2025-coffee-shout/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A3%BC%EC%A0%9C-%EB%B0%8F-%EA%B8%B0%ED%9A%8D-%EB%B0%B0%EA%B2%BD)
 - [프로젝트 설명 및 페르소나](https://github.com/woowacourse-teams/2025-coffee-shout/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EB%AA%85-%EB%B0%8F-%ED%8E%98%EB%A5%B4%EC%86%8C%EB%82%98)
-- 핵심 기능 및 흐름
 - 미니게임 구성
 
 ## 🧾 팀 운영

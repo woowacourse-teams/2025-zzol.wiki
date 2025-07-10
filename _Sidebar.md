@@ -27,6 +27,6 @@
 - [플랫폼, 환경 정의 및 이유 정리](https://github.com/woowacourse-teams/2025-coffee-shout/wiki/%ED%94%8C%EB%9E%AB%ED%8F%BC,-%ED%99%98%EA%B2%BD-%EC%A0%95%EC%9D%98-%EB%B0%8F-%EC%9D%B4%EC%9C%A0-%EC%A0%95%EB%A6%AC)
 
 ### 백엔드
-- 백엔드 기술 스택 및 선정 이유
-- 아키텍처
-- 테스트
+- [기술 선정 이유](https://github.com/woowacourse-teams/2025-coffee-shout/wiki/%F0%9F%94%A7-%EA%B8%B0%EC%88%A0-%EC%84%A0%EC%A0%95-%EC%9D%B4%EC%9C%A0)
+- [아키텍처 & 패키지 구조](https://github.com/woowacourse-teams/2025-coffee-shout/wiki/%F0%9F%8F%A1-%EC%95%84%ED%82%A4%ED%83%9D%EC%B2%98-%26-%ED%8C%A8%ED%82%A4%EC%A7%80-%EA%B5%AC%EC%A1%B0)
+- [테스트](https://github.com/woowacourse-teams/2025-coffee-shout/wiki/%F0%9F%A7%AA-%ED%85%8C%EC%8A%A4%ED%8A%B8)

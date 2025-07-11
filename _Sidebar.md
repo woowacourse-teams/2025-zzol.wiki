@@ -18,6 +18,7 @@
 
 ### 백엔드
 - [백엔드 코드 컨벤션](https://github.com/woowacourse-teams/2025-coffee-shout/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [기술 제안 방법](https://github.com/woowacourse-teams/2025-coffee-shout/wiki/%EA%B8%B0%EC%88%A0-%EC%A0%9C%EC%95%88-%EB%B0%A9%EB%B2%95)
 
 ## ⚙️ 기술 구조
 

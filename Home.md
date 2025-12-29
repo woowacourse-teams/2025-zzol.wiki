@@ -1,10 +1,9 @@
 <div align="center">
 
-  <h1>☕️ 커피빵 팀 위키 ☕️</h1>
-  <h3>똥손도 즐기는 커피빵 전쟁!</h3>
+  <h1>🎮 ZZOL 팀 위키 🎮</h1>
+  <h3>쫄릴 준비 됐어? 똥손도 즐기는 게임 기반 추첨 서비스</h3>
 
-  <!-- 커피빵 로고 또는 이미지 -->
-  <!-- <img src="path/to/image.png" alt="커피빵 이미지" width="200" /> -->
+  <img alt="banner" src="https://github.com/user-attachments/assets/bd6bc509-16bf-4c2d-aab1-21fd346398f1" />
 
 </div>
 
